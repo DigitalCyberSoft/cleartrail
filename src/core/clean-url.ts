@@ -1,7 +1,7 @@
 import type { CompiledProvider, CompiledRule, CleanResult, CleanOptions, RemovedParam } from './types';
 import { DEFAULT_CLEAN_OPTIONS } from './types';
 import { InvalidUrlError, TooManyRedirectsError } from './errors';
-import { validateProtocol } from './url-security';
+import { validateProtocol, isLocalUrl } from './url-security';
 
 const MAX_REDIRECT_DEPTH = 10;
 
@@ -38,6 +38,11 @@ export function cleanUrl(
   }
 
   validateProtocol(urlStr);
+
+  // Skip local/private addresses -- you're developing, not being tracked
+  if (isLocalUrl(urlStr)) {
+    return result;
+  }
 
   // Check whitelist
   const hostname = parsed.hostname.toLowerCase();

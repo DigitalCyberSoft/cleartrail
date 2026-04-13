@@ -160,6 +160,30 @@ describe('cleanUrl', () => {
     });
   });
 
+  describe('local URLs', () => {
+    it('skips cleaning for localhost', () => {
+      const providers = compile(GLOBAL_RULES);
+      const result = cleanUrl('http://localhost:3000/app?utm_source=test&ref=header', providers);
+      expect(result.url).toContain('utm_source=test');
+      expect(result.url).toContain('ref=header');
+      expect(result.removed.length).toBe(0);
+    });
+
+    it('skips cleaning for private IPs', () => {
+      const providers = compile(GLOBAL_RULES);
+      const result = cleanUrl('http://192.168.1.1/admin?fbclid=abc&id=1', providers);
+      expect(result.url).toContain('fbclid=abc');
+      expect(result.removed.length).toBe(0);
+    });
+
+    it('skips cleaning for 127.0.0.1', () => {
+      const providers = compile(GLOBAL_RULES);
+      const result = cleanUrl('http://127.0.0.1:8080/api?ref=header&utm_source=x', providers);
+      expect(result.url).toContain('ref=header');
+      expect(result.url).toContain('utm_source=x');
+    });
+  });
+
   describe('error handling', () => {
     it('throws InvalidUrlError for garbage input', () => {
       const providers = compile(GLOBAL_RULES);
