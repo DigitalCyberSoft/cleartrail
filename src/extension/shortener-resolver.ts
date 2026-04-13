@@ -80,7 +80,7 @@ async function resolveShortener(
           redirect: 'manual',
           signal: controller.signal,
         });
-      } catch {
+      } catch (headErr) {
         // HEAD might fail; try GET
         try {
           response = await fetch(currentUrl, {
@@ -88,7 +88,11 @@ async function resolveShortener(
             redirect: 'manual',
             signal: controller.signal,
           });
-        } catch {
+        } catch (getErr) {
+          // Chrome's Private Network Access blocks fetches to private IPs
+          // at the network level (TypeError: Failed to fetch). This catches
+          // DNS rebinding attacks where a domain resolves to 127.0.0.1 etc.
+          console.warn(`[Clear Trail] Fetch blocked (likely private network): ${currentUrl}`);
           break;
         }
       }
