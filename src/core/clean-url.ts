@@ -94,11 +94,14 @@ export function cleanUrl(
               extracted = 'https://' + extracted;
             }
 
+            // Validate the extracted URL: parseable, safe protocol, not local
             try {
-              new URL(extracted); // validate
+              new URL(extracted);
+              validateProtocol(extracted);
             } catch {
               continue;
             }
+            if (isLocalUrl(extracted)) continue;
 
             currentUrl = extracted;
             result.redirected = true;

@@ -116,31 +116,32 @@ export function serializeRuleset(ruleset: CompiledRuleset): SerializedRuleset {
 
 /**
  * Deserialize a stored ruleset back into compiled form.
+ * Uses safeCompile (with length limits) because storage could be tampered with.
  */
 export function deserializeRuleset(serialized: SerializedRuleset): CompiledRuleset {
   return {
     providers: serialized.providers.map((p): CompiledProvider => ({
       name: p.name,
-      urlPattern: trustedCompile(p.urlPatternSource),
+      urlPattern: safeCompile(p.urlPatternSource),
       urlPatternSource: p.urlPatternSource,
       rules: p.rules.map((s) => ({
-        pattern: trustedCompile(wrapRulePattern(s), 'g'),
+        pattern: safeCompile(wrapRulePattern(s), 'g'),
         source: s,
       })),
       rawRules: p.rawRules.map((s) => ({
-        pattern: trustedCompile(s, 'g'),
+        pattern: safeCompile(s, 'g'),
         source: s,
       })),
       referralMarketing: p.referralMarketing.map((s) => ({
-        pattern: trustedCompile(wrapRulePattern(s), 'g'),
+        pattern: safeCompile(wrapRulePattern(s), 'g'),
         source: s,
       })),
       redirections: p.redirections.map((s) => ({
-        pattern: trustedCompile(wrapRedirectionPattern(s)),
+        pattern: safeCompile(wrapRedirectionPattern(s)),
         source: s,
       })),
       exceptions: p.exceptions.map((s) => ({
-        pattern: trustedCompile(s),
+        pattern: safeCompile(s),
         source: s,
       })),
       completeProvider: p.completeProvider,

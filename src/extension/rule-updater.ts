@@ -70,7 +70,19 @@ export async function updateRules(): Promise<{ success: boolean; message: string
     });
     if (response.ok) {
       const text = await response.text();
-      const domains = text.split('\n').map((l) => l.trim()).filter((l) => l && !l.startsWith('#'));
+      const DOMAIN_PATTERN = /^[a-z0-9]([a-z0-9-]*[a-z0-9])?(\.[a-z0-9]([a-z0-9-]*[a-z0-9])?)+$/i;
+      const MAX_SHORTENER_DOMAINS = 10_000;
+
+      const domains = text
+        .split('\n')
+        .map((l) => l.trim())
+        .filter((l) => l && !l.startsWith('#') && DOMAIN_PATTERN.test(l));
+
+      if (domains.length > MAX_SHORTENER_DOMAINS) {
+        console.warn(`[Clear Trail] Shortener list too large (${domains.length}), capping at ${MAX_SHORTENER_DOMAINS}`);
+        domains.length = MAX_SHORTENER_DOMAINS;
+      }
+
       if (domains.length > 0) {
         await chrome.storage.local.set({
           shortenerDomains: domains,

@@ -1,6 +1,26 @@
 import type { CompiledRuleset, DNRRule, DNRGenerationReport } from './types';
 
 /**
+ * Extract domain names from a ClearURLs urlPattern regex.
+ * e.g., "^https?:\\/\\/(?:[a-z0-9-]+\\.)*?google(?:\\.[a-z]{2,}){1,}" → ["google.com"]
+ *
+ * Used to scope DNR redirect rules to the provider's domain, preventing
+ * a compromised upstream from injecting redirect rules that match arbitrary sites.
+ */
+function extractDomainsFromPattern(urlPattern: string): string[] {
+  // Match literal domain names in the pattern (e.g., "google", "facebook\\.com", "amazon")
+  // ClearURLs patterns typically have the domain as a literal string between escapes.
+  const domainMatch = urlPattern.match(/(?:[a-z0-9-]+\\.)*?([a-z][a-z0-9-]+)(?:\\?\.[a-z])/);
+  if (domainMatch?.[1]) {
+    const base = domainMatch[1];
+    // Return common TLD variants so requestDomains matches actual requests
+    return [`${base}.com`, `${base}.org`, `${base}.net`, `${base}.co.uk`, `${base}.de`, `${base}.fr`, `${base}.es`, `${base}.it`, `${base}.nl`, `${base}.com.br`, `${base}.co.jp`, `${base}.com.au`, `${base}.ca`, `${base}.ru`, `${base}.in`];
+  }
+  // If pattern is ".*" (global), return empty (no domain scoping)
+  return [];
+}
+
+/**
  * Known expansions for common wildcard rules.
  * When a rule like "utm_.*" can't go into DNR removeParams (exact names only),
  * we enumerate the known concrete variants here.
@@ -75,10 +95,20 @@ export function generateDNRRules(ruleset: CompiledRuleset): {
       }
     }
 
-    // Process redirections as regexFilter rules
+    // Process redirections as regexFilter rules.
+    // Scoped to the provider's urlPattern domain to prevent a compromised
+    // upstream from injecting redirect rules that match arbitrary domains.
+    const providerDomains = extractDomainsFromPattern(provider.urlPatternSource);
+
     for (const redir of provider.redirections) {
-      // DNR regex is more limited than JS regex, but basic ClearURLs patterns work
-      // The redirection source (before wrapping) is the capture pattern
+      const condition: DNRRule['condition'] = {
+        regexFilter: redir.source,
+        resourceTypes: ['main_frame'],
+      };
+      if (providerDomains.length > 0) {
+        condition.requestDomains = providerDomains;
+      }
+
       redirectRules.push({
         id: ruleId++,
         priority: 1,
@@ -88,10 +118,7 @@ export function generateDNRRules(ruleset: CompiledRuleset): {
             regexSubstitution: '\\1',
           },
         },
-        condition: {
-          regexFilter: redir.source,
-          resourceTypes: ['main_frame'],
-        },
+        condition,
       });
     }
   }

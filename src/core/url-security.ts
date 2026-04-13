@@ -36,8 +36,13 @@ export function isLocalUrl(urlStr: string): boolean {
     return true;
   }
 
-  // Check IPv4 private ranges
+  // Check IPv4 private ranges (standard dotted-decimal)
   if (isPrivateIPv4(hostname)) {
+    return true;
+  }
+
+  // Check non-standard IP representations: decimal, hex, octal, IPv4-mapped IPv6
+  if (isNonStandardPrivateIP(hostname)) {
     return true;
   }
 
@@ -70,6 +75,66 @@ function isPrivateIPv4(hostname: string): boolean {
   if (a === 0 && b === 0 && nums[2] === 0 && nums[3] === 0) return true;
   // 169.254.0.0/16 (link-local)
   if (a === 169 && b === 254) return true;
+
+  return false;
+}
+
+/**
+ * Detect non-standard IP representations that bypass dotted-decimal checks.
+ * Handles: decimal (2130706433), hex (0x7f000001), octal (0177.0.0.1),
+ * and IPv4-mapped IPv6 (::ffff:127.0.0.1).
+ */
+function isNonStandardPrivateIP(hostname: string): boolean {
+  const h = hostname.replace(/^\[|\]$/g, '');
+
+  // Decimal integer IP (e.g., 2130706433 = 127.0.0.1)
+  if (/^\d{1,10}$/.test(h)) {
+    const num = parseInt(h, 10);
+    if (isNaN(num) || num < 0 || num > 0xFFFFFFFF) return false;
+    const a = (num >>> 24) & 0xFF;
+    const b = (num >>> 16) & 0xFF;
+    return isPrivateIPv4(`${a}.${b}.${(num >>> 8) & 0xFF}.${num & 0xFF}`);
+  }
+
+  // Hex IP (e.g., 0x7f000001)
+  if (/^0x[0-9a-fA-F]{1,8}$/i.test(h)) {
+    const num = parseInt(h, 16);
+    const a = (num >>> 24) & 0xFF;
+    const b = (num >>> 16) & 0xFF;
+    return isPrivateIPv4(`${a}.${b}.${(num >>> 8) & 0xFF}.${num & 0xFF}`);
+  }
+
+  // Octal IP (e.g., 0177.0.0.01)
+  if (/^0\d/.test(h) && h.includes('.')) {
+    const parts = h.split('.');
+    if (parts.length === 4) {
+      const nums = parts.map((p) => parseInt(p, 8));
+      if (nums.every((n) => !isNaN(n) && n >= 0 && n <= 255)) {
+        return isPrivateIPv4(nums.join('.'));
+      }
+    }
+  }
+
+  // IPv4-mapped IPv6 (e.g., ::ffff:127.0.0.1 or ::ffff:7f00:1)
+  if (h.toLowerCase().startsWith('::ffff:')) {
+    const mapped = h.slice(7);
+    if (mapped.includes('.')) {
+      return isPrivateIPv4(mapped);
+    }
+    // Hex form: ::ffff:7f00:0001
+    const hexParts = mapped.split(':');
+    if (hexParts.length === 2) {
+      const high = parseInt(hexParts[0]!, 16);
+      const low = parseInt(hexParts[1]!, 16);
+      if (!isNaN(high) && !isNaN(low)) {
+        const a = (high >>> 8) & 0xFF;
+        const b = high & 0xFF;
+        const c = (low >>> 8) & 0xFF;
+        const d = low & 0xFF;
+        return isPrivateIPv4(`${a}.${b}.${c}.${d}`);
+      }
+    }
+  }
 
   return false;
 }

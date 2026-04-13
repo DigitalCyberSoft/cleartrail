@@ -12,6 +12,9 @@ const statLastUpdate = document.getElementById('stat-last-update')!;
 const statCacheUnshortener = document.getElementById('stat-cache-unshortener')!;
 const statCacheCleaning = document.getElementById('stat-cache-cleaning')!;
 const statUrlsCleaned = document.getElementById('stat-urls-cleaned')!;
+const statParamsStripped = document.getElementById('stat-params-stripped')!;
+const statDnrMatches = document.getElementById('stat-dnr-matches')!;
+const statShortenersExpanded = document.getElementById('stat-shorteners-expanded')!;
 
 document.addEventListener('DOMContentLoaded', async () => {
   await loadSettings();
@@ -30,6 +33,9 @@ async function loadStats() {
     const response = await chrome.runtime.sendMessage({ action: 'getStats' });
     if (response) {
       statUrlsCleaned.textContent = String(response.stats?.urlsCleaned ?? 0);
+      statParamsStripped.textContent = String(response.stats?.paramStripped ?? 0);
+      statDnrMatches.textContent = String(response.stats?.dnrRuleMatches ?? 0);
+      statShortenersExpanded.textContent = String(response.stats?.shortenersExpanded ?? 0);
       statCacheUnshortener.textContent = String(response.caches?.unshortener?.size ?? 0);
       statCacheCleaning.textContent = String(response.caches?.cleaning?.size ?? 0);
     }

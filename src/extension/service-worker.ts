@@ -5,7 +5,7 @@ import { installDynamicRules } from './dnr-manager';
 import { registerNavigationCleaner } from './navigation-cleaner';
 import { registerShortenerResolver } from './shortener-resolver';
 import { scheduleUpdates, updateRules } from './rule-updater';
-import { loadStats } from './stats';
+import { loadStats, registerDnrDebugListener } from './stats';
 
 // ── State ───────────────────────────────────────────────────────────
 
@@ -95,6 +95,7 @@ async function initialize(): Promise<void> {
 
   // Register listeners
   registerNavigationCleaner(getProviders, getOptions, cleaningCache);
+  registerDnrDebugListener();
   registerShortenerResolver(
     shortenerDomains,
     getProviders,
@@ -147,7 +148,10 @@ async function compileFromBundled(): Promise<void> {
 
 // ── Message handling (for options page) ─────────────────────────────
 
-chrome.runtime.onMessage.addListener((message, _sender, sendResponse) => {
+chrome.runtime.onMessage.addListener((message, sender, sendResponse) => {
+  // Only accept messages from our own extension
+  if (sender.id !== chrome.runtime.id) return;
+
   if (message.action === 'getStats') {
     import('./stats').then(({ getStats }) => {
       sendResponse({

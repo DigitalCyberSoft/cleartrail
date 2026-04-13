@@ -52,6 +52,34 @@ describe('isLocalUrl', () => {
     expect(isLocalUrl('http://[fc00::1]/')).toBe(true);
   });
 
+  it('detects decimal IP (2130706433 = 127.0.0.1)', () => {
+    expect(isLocalUrl('http://2130706433/')).toBe(true);
+  });
+
+  it('detects hex IP (0x7f000001 = 127.0.0.1)', () => {
+    expect(isLocalUrl('http://0x7f000001/')).toBe(true);
+  });
+
+  it('detects octal IP (0177.0.0.1 = 127.0.0.1)', () => {
+    expect(isLocalUrl('http://0177.0.0.1/')).toBe(true);
+  });
+
+  it('detects decimal private IP (167772161 = 10.0.0.1)', () => {
+    expect(isLocalUrl('http://167772161/')).toBe(true);
+  });
+
+  it('detects IPv4-mapped IPv6 (::ffff:127.0.0.1)', () => {
+    expect(isLocalUrl('http://[::ffff:127.0.0.1]/')).toBe(true);
+  });
+
+  it('detects IPv4-mapped IPv6 private (::ffff:10.0.0.1)', () => {
+    expect(isLocalUrl('http://[::ffff:10.0.0.1]/')).toBe(true);
+  });
+
+  it('does not flag public decimal IP', () => {
+    expect(isLocalUrl('http://134744072/')).toBe(false); // 8.8.8.8
+  });
+
   it('allows normal domains', () => {
     expect(isLocalUrl('https://google.com/')).toBe(false);
     expect(isLocalUrl('https://example.com/path')).toBe(false);
