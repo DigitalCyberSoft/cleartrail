@@ -137,8 +137,11 @@ async function resolveShortener(
 
       // Cache and redirect
       cache.set(originalUrl, currentUrl);
+      console.log(`[Clear Trail] Expanded shortener:`);
+      console.log(`  Before: ${originalUrl}`);
+      console.log(`  After:  ${currentUrl}`);
+      console.log(`  Hops:   ${hops}`);
       chrome.tabs.update(tabId, { url: currentUrl });
-      console.log(`[Clear Trail] Expanded shortener: ${originalUrl} → ${currentUrl} (${hops} hops)`);
     }
   } catch (e) {
     if ((e as Error).name !== 'AbortError') {

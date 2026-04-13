@@ -42,8 +42,14 @@ export function registerNavigationCleaner(
       cleaningCache.set(url, result.url);
 
       if (result.url !== url) {
+        console.log(`[Clear Trail] Cleaned URL:`);
+        console.log(`  Before: ${url}`);
+        console.log(`  After:  ${result.url}`);
+        console.log(`  Removed: ${result.removed.map(r => `${r.key} (${r.provider})`).join(', ')}`);
+        if (result.actions.length > 0) {
+          console.log(`  Actions: ${result.actions.join(', ')}`);
+        }
         chrome.tabs.update(details.tabId, { url: result.url });
-        console.log(`[Clear Trail] Cleaned: ${result.removed.length} params removed`);
       }
 
       // Homograph detection (log only for now)
