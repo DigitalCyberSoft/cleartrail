@@ -1,0 +1,2021 @@
+[
+  {
+    "id": 86,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "transform": {
+          "queryTransform": {
+            "removeParams": [
+              "CMP",
+              "CMP_ID",
+              "CMP_SKU",
+              "DEAL_ID",
+              "Echobox",
+              "INT_ID",
+              "IdSku",
+              "L",
+              "LSNPUBID",
+              "MER",
+              "MID",
+              "PostType",
+              "RID",
+              "RewriteLast",
+              "S",
+              "ScCid",
+              "ServiceType",
+              "Source",
+              "T",
+              "TheTime",
+              "UniqueID",
+              "V",
+              "VEN3",
+              "__eep__",
+              "__source",
+              "__tn__",
+              "__twitter_impression",
+              "_branch_match_id",
+              "_branch_referrer",
+              "_bta_c",
+              "_bta_tid",
+              "_d",
+              "_encoding",
+              "_from",
+              "_hsenc",
+              "_hsmi",
+              "_ke",
+              "_kx",
+              "_li",
+              "_nc_x",
+              "_r",
+              "_rdr",
+              "_requestid",
+              "_returnURL",
+              "_t",
+              "_trkparms",
+              "_trksid",
+              "_u",
+              "_v",
+              "_xtd",
+              "aComposeInputSearch",
+              "aaxitk",
+              "abbucket",
+              "abid",
+              "abtest",
+              "ac",
+              "acampID",
+              "acc",
+              "acd",
+              "acm",
+              "actCampaignType",
+              "actId",
+              "actSource",
+              "action_history",
+              "activity_id",
+              "adId",
+              "ad_click_id",
+              "ad_src",
+              "add_mots",
+              "adid",
+              "af",
+              "afSmartRedirect",
+              "aff_request_id",
+              "algo_exp_id",
+              "algo_expid",
+              "algo_pvid",
+              "ali_refid",
+              "ali_trackid",
+              "alid",
+              "almBrandId",
+              "amp",
+              "api",
+              "app",
+              "app_platform",
+              "app_version",
+              "apptime",
+              "appuid",
+              "aqs",
+              "as",
+              "ascsubtag",
+              "atyp",
+              "author_share",
+              "b",
+              "bbid",
+              "begin",
+              "behavior",
+              "bftRwd",
+              "bftTag",
+              "bi",
+              "bizType",
+              "broadcast_type",
+              "browser_id",
+              "btsid",
+              "businessType",
+              "buvid",
+              "bxid",
+              "c",
+              "c2",
+              "c3",
+              "cache",
+              "cad",
+              "callback",
+              "camp",
+              "campaign",
+              "can_id",
+              "cancelUrl",
+              "cbrd",
+              "cd",
+              "chave",
+              "cid",
+              "ck_subscriber_id",
+              "clickId",
+              "clickOrigin",
+              "clickTime",
+              "clickTrackInfo",
+              "click_key",
+              "click_sum",
+              "clickid",
+              "client",
+              "cm_lm",
+              "cm_mmc",
+              "cmp",
+              "cn",
+              "cndid",
+              "code",
+              "codigo",
+              "collection-tab-name",
+              "comment_tracking",
+              "condition",
+              "consultoria",
+              "content",
+              "content-id",
+              "context_referrer",
+              "contextual",
+              "correlation_id",
+              "countview",
+              "cpp",
+              "cpt",
+              "creative",
+              "creativeASIN",
+              "crid",
+              "cs_tk",
+              "cshid",
+              "ct",
+              "ctx",
+              "cuid",
+              "curPageLogUid",
+              "cv",
+              "cvid",
+              "cxt",
+              "dchild",
+              "dcr",
+              "ddw",
+              "description",
+              "detailNewVersion",
+              "dgc",
+              "dgseg",
+              "di",
+              "dib",
+              "dib_tag",
+              "did",
+              "disc",
+              "dl",
+              "dm_i",
+              "docid",
+              "dop_ab_variant",
+              "dop_id",
+              "dop_req_id",
+              "dop_source_zone_name",
+              "dp",
+              "dpr",
+              "dr_tracker",
+              "ds_ch",
+              "dt_dapp",
+              "dti",
+              "eav",
+              "ecid",
+              "ecp",
+              "ef_id",
+              "ei",
+              "eid",
+              "email",
+              "email_referrer",
+              "email_source",
+              "email_subject",
+              "email_token",
+              "enableLinkTrace",
+              "enableSPA",
+              "entrypoint",
+              "environment",
+              "epar",
+              "epic_affiliate",
+              "epic_gameId",
+              "epik",
+              "esrc",
+              "ex",
+              "exSource",
+              "exp",
+              "fb_action_types",
+              "fb_ref",
+              "fbadid",
+              "fbs",
+              "feature",
+              "federated_search_id",
+              "field-lbr_brands_browse-bin",
+              "fl",
+              "flag",
+              "fm",
+              "form",
+              "form_type",
+              "franq",
+              "fref",
+              "from",
+              "from_search",
+              "from_source",
+              "from_srp",
+              "ftag",
+              "ftentidentifier",
+              "funnel",
+              "funnelUUID",
+              "gacd",
+              "gad_campaignid",
+              "gad_source",
+              "gatewayAdapt",
+              "gbraid",
+              "gclid",
+              "gclsrc",
+              "gps-id",
+              "grpos",
+              "guccounter",
+              "guce_referrer",
+              "guce_referrer_sig",
+              "h",
+              "hash",
+              "hl",
+              "hpid",
+              "hrc",
+              "hsa_cr_id",
+              "hydadcr",
+              "i",
+              "i-would-rather-use-firefox",
+              "i_cid",
+              "ictx",
+              "id",
+              "id_origem_vivo",
+              "identityID",
+              "idorvanity",
+              "idprob",
+              "ie",
+              "iflsig",
+              "ignoreEngage",
+              "igsh",
+              "igshid",
+              "image",
+              "img_index",
+              "imgrefurl",
+              "impid",
+              "impsrc",
+              "ingession",
+              "initiative_id",
+              "int_campaign",
+              "intcid",
+              "internal",
+              "internalSource",
+              "intl",
+              "irclickid",
+              "iref",
+              "irgwc",
+              "isSubdomainTitle",
+              "is_retargeting",
+              "is_room_feed",
+              "is_story_h5",
+              "istBid",
+              "istCompanyId",
+              "istFeedId",
+              "istItemId",
+              "itm_campaign",
+              "itm_medium",
+              "itm_source",
+              "itm_term",
+              "ito",
+              "iv",
+              "iv_",
+              "je",
+              "k_clickid",
+              "keywords",
+              "kw",
+              "language",
+              "lcb",
+              "leadOutUrl",
+              "li_fat_id",
+              "licu",
+              "lid",
+              "lien",
+              "linkCode",
+              "linkId",
+              "link_id",
+              "lmdsid",
+              "loc",
+              "log",
+              "login_source",
+              "lr",
+              "ls_ref",
+              "lygClk",
+              "m_bt",
+              "maas",
+              "mall_affr",
+              "marketplace",
+              "marketplaceID",
+              "mb",
+              "mbid",
+              "mc_cid",
+              "mc_eid",
+              "medium",
+              "mergeHashcode",
+              "mibextid",
+              "mid",
+              "midSig",
+              "midToken",
+              "miniLink",
+              "mkt_tok",
+              "mktportal",
+              "mots",
+              "mp",
+              "mpid",
+              "ms3_c",
+              "msclkid",
+              "msg",
+              "msource",
+              "mytmenu",
+              "n_cid",
+              "nb",
+              "ncid",
+              "nnc",
+              "node",
+              "noredirect",
+              "npc",
+              "npi",
+              "nr_email_referer",
+              "ns",
+              "o",
+              "ocid",
+              "oe",
+              "offerListId",
+              "opn",
+              "oq",
+              "organic_search_click",
+              "origin",
+              "originalReferer",
+              "originalSubdomain",
+              "original_referer",
+              "osId",
+              "otpToken",
+              "p",
+              "pa",
+              "padding",
+              "page",
+              "pageid",
+              "paipv",
+              "partner",
+              "pc",
+              "pcampaignid",
+              "pdp_ext_f",
+              "pdp_filters",
+              "pdp_npi",
+              "pf",
+              "pid",
+              "pid_pvid",
+              "pk_campaign",
+              "pk_kwd",
+              "pl",
+              "plat_id",
+              "platform",
+              "pldnSite",
+              "plim",
+              "pos",
+              "position",
+              "post_res",
+              "pp",
+              "ppn",
+              "ppt",
+              "pq",
+              "preview_pb",
+              "price",
+              "primeCampaignId",
+              "prm",
+              "prmd",
+              "prod",
+              "psc",
+              "psf_variant",
+              "pt",
+              "ptl",
+              "publish_id",
+              "pv_id",
+              "pvid",
+              "qH",
+              "qid",
+              "qp",
+              "qs",
+              "qualifier",
+              "quantity",
+              "rank",
+              "rdc",
+              "rdr",
+              "rdt",
+              "rdt_cid",
+              "reco_id",
+              "redig",
+              "redircnt",
+              "redirect_source",
+              "redirectedFrom",
+              "ref",
+              "refId",
+              "refPageId",
+              "refRID",
+              "ref_",
+              "ref_campaign",
+              "ref_ctx_id",
+              "ref_noscript",
+              "ref_source",
+              "ref_url",
+              "refer_from",
+              "refer_method",
+              "reference_id",
+              "referral_code",
+              "referral_story_type",
+              "referrer",
+              "referringContentType",
+              "referringId",
+              "refinements",
+              "rel",
+              "release",
+              "riftinfo",
+              "rlid",
+              "rlz",
+              "rmatt",
+              "rnid",
+              "roession",
+              "rps",
+              "rtoken",
+              "rv",
+              "s",
+              "sPartner",
+              "s_term",
+              "sa",
+              "sample",
+              "sampling",
+              "sc",
+              "sc_referrer",
+              "sc_ua",
+              "scenario",
+              "scene",
+              "sclient",
+              "scm",
+              "scm_id",
+              "sd",
+              "search_layout",
+              "search_type",
+              "sectionName",
+              "sei",
+              "seid",
+              "sending_id",
+              "seq_no",
+              "session_id",
+              "sfnsn",
+              "sh",
+              "share",
+              "shareRedId",
+              "shareToken",
+              "share_app_name",
+              "share_crt_v",
+              "share_from",
+              "share_from_user_hidden",
+              "share_id",
+              "share_iid",
+              "share_intent",
+              "share_medium",
+              "share_plat",
+              "share_session_id",
+              "share_source",
+              "share_tag",
+              "shareurl",
+              "short_name",
+              "shortlink",
+              "si",
+              "sid",
+              "site",
+              "siteId",
+              "site_id",
+              "sk",
+              "skipTwisterOG",
+              "sm",
+              "smid",
+              "snr",
+              "social_params",
+              "social_share",
+              "source",
+              "sourceType",
+              "source_impression_id",
+              "source_location",
+              "sourceid",
+              "sp",
+              "spIA",
+              "spJobID",
+              "spMailingID",
+              "spReportId",
+              "spUserID",
+              "sp_atk",
+              "sp_csd",
+              "sp_tk",
+              "splot",
+              "spm",
+              "spm_id_from",
+              "spreadType",
+              "sprefix",
+              "sr",
+              "sr_share",
+              "src",
+              "srcSns",
+              "srcc",
+              "srno",
+              "srs",
+              "srsltid",
+              "ssid",
+              "ssm",
+              "st",
+              "starsLeft",
+              "stl",
+              "store",
+              "sub",
+              "success",
+              "suid",
+              "swnt",
+              "sxsrf",
+              "sznclid",
+              "t",
+              "tag",
+              "taid",
+              "tbs",
+              "tctx",
+              "templateId",
+              "templateKey",
+              "terminal_id",
+              "test",
+              "th",
+              "ti",
+              "tid",
+              "timestamp",
+              "title",
+              "tmLog",
+              "toWww",
+              "tpa",
+              "trace",
+              "traceId",
+              "tracelog",
+              "trackId",
+              "trackInfo",
+              "track_click",
+              "tracking",
+              "trackingId",
+              "tracking_id",
+              "trk",
+              "trkEmail",
+              "trkid",
+              "ts",
+              "tt",
+              "tt_content",
+              "tt_medium",
+              "ttclid",
+              "turing_bucket",
+              "twclid",
+              "twsrc",
+              "type",
+              "type_recherche",
+              "type_recherche_forum",
+              "u",
+              "u1",
+              "u_code",
+              "uact",
+              "ucbcb",
+              "uid",
+              "un",
+              "unique_k",
+              "up_id",
+              "url",
+              "user_flow",
+              "user_id",
+              "user_number_id",
+              "usg",
+              "ut_sk",
+              "utkn",
+              "utm_medium",
+              "utm_source",
+              "utm_v",
+              "utparam",
+              "vd_source",
+              "ved",
+              "verifyBiz",
+              "verifyType",
+              "verifyUuid",
+              "vero_conv",
+              "vero_id",
+              "versao",
+              "vet",
+              "via",
+              "video_source",
+              "visitId",
+              "visit_id",
+              "vp",
+              "vss",
+              "vtargid",
+              "waad",
+              "wbdcd",
+              "wbraid",
+              "webUserId",
+              "weibo_id",
+              "whid",
+              "ws_ab_test",
+              "wtsid",
+              "x",
+              "xhsshare",
+              "xid",
+              "xptdk",
+              "xsec_source",
+              "xt_at",
+              "xtor",
+              "zanpid",
+              "zf"
+            ]
+          }
+        }
+      }
+    },
+    "condition": {
+      "urlFilter": "*",
+      "resourceTypes": [
+        "main_frame"
+      ]
+    }
+  },
+  {
+    "id": 1,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1"
+      }
+    },
+    "condition": {
+      "regexFilter": "^https?:\\/\\/(?:[a-z0-9-]+\\.)*?google(?:\\.[a-z]{2,}){1,}\\/url\\?.*?(?:url|q)=(https?[^&]+)",
+      "resourceTypes": [
+        "main_frame"
+      ]
+    }
+  },
+  {
+    "id": 2,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1"
+      }
+    },
+    "condition": {
+      "regexFilter": "^https?:\\/\\/(?:[a-z0-9-]+\\.)*?google(?:\\.[a-z]{2,}){1,}\\/.*?adurl=([^&]+)",
+      "resourceTypes": [
+        "main_frame"
+      ]
+    }
+  },
+  {
+    "id": 3,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1"
+      }
+    },
+    "condition": {
+      "regexFilter": "^https?:\\/\\/(?:[a-z0-9-]+\\.)*?google(?:\\.[a-z]{2,}){1,}\\/amp\\/s\\/([^&]+)",
+      "resourceTypes": [
+        "main_frame"
+      ]
+    }
+  },
+  {
+    "id": 4,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1"
+      }
+    },
+    "condition": {
+      "regexFilter": "^https?:\\/\\/(?:[a-z0-9-]+\\.)*?doubleclick(?:\\.[a-z]{2,}){1,}\\/.*?tag_for_child_directed_treatment=;%3F([^&]*)",
+      "resourceTypes": [
+        "main_frame"
+      ]
+    }
+  },
+  {
+    "id": 5,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1"
+      }
+    },
+    "condition": {
+      "regexFilter": "^https?:\\/\\/(?:[a-z0-9-]+\\.)*?googleadservices\\.com\\/.*?adurl=([^&]*)",
+      "resourceTypes": [
+        "main_frame"
+      ]
+    }
+  },
+  {
+    "id": 6,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1"
+      }
+    },
+    "condition": {
+      "regexFilter": "^https?:\\/\\/(?:[a-z0-9-]+\\.)*?amazon-adsystem(?:\\.[a-z]{2,}){1,}\\/x\\/c\\/.+?\\/([^&]+)",
+      "resourceTypes": [
+        "main_frame"
+      ]
+    }
+  },
+  {
+    "id": 7,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1"
+      }
+    },
+    "condition": {
+      "regexFilter": "^https?:\\/\\/(?:[a-z0-9-]+\\.)*?youtube\\.com\\/redirect?.*?q=([^&]*)",
+      "resourceTypes": [
+        "main_frame"
+      ]
+    }
+  },
+  {
+    "id": 8,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1"
+      }
+    },
+    "condition": {
+      "regexFilter": "^https?:\\/\\/l[a-z]?\\.facebook\\.com/l\\.php\\?.*?u=(https?%3A%2F%2F[^&]*)",
+      "resourceTypes": [
+        "main_frame"
+      ]
+    }
+  },
+  {
+    "id": 9,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1"
+      }
+    },
+    "condition": {
+      "regexFilter": "^https?:\\/\\/out\\.reddit\\.com\\/.*?url=([^&]*)",
+      "resourceTypes": [
+        "main_frame"
+      ]
+    }
+  },
+  {
+    "id": 10,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1"
+      }
+    },
+    "condition": {
+      "regexFilter": "^https?:\\/\\/click\\.redditmail\\.com\\/.*?url=([^&]*)",
+      "resourceTypes": [
+        "main_frame"
+      ]
+    }
+  },
+  {
+    "id": 11,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1"
+      }
+    },
+    "condition": {
+      "regexFilter": "^https?:\\/\\/(?:[a-z0-9-]+\\.)*?rover\\.ebay(?:\\.[a-z]{2,}){1,}\\/rover.*mpre=([^&]*)",
+      "resourceTypes": [
+        "main_frame"
+      ]
+    }
+  },
+  {
+    "id": 12,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1"
+      }
+    },
+    "condition": {
+      "regexFilter": "^https?:\\/\\/(?:[a-z0-9-]+\\.)*?links\\.govdelivery\\.com.*\\/track\\?.*(https?:\\/\\/.*)",
+      "resourceTypes": [
+        "main_frame"
+      ]
+    }
+  },
+  {
+    "id": 13,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1"
+      }
+    },
+    "condition": {
+      "regexFilter": "^https?:\\/\\/(?:[a-z0-9-]+\\.)*?steamcommunity\\.com\\/linkfilter\\/\\?url=([^&]*)",
+      "resourceTypes": [
+        "main_frame"
+      ]
+    }
+  },
+  {
+    "id": 14,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1"
+      }
+    },
+    "condition": {
+      "regexFilter": "https?:\\/\\/[^/]+\\/v1\\/[0-9a-f]{64}\\/(.*)",
+      "resourceTypes": [
+        "main_frame"
+      ]
+    }
+  },
+  {
+    "id": 15,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1"
+      }
+    },
+    "condition": {
+      "regexFilter": "^https?:\\/\\/(?:[a-z0-9-]+\\.)*?deviantart\\.com\\/.*?\\/outgoing\\?(.*)",
+      "resourceTypes": [
+        "main_frame"
+      ]
+    }
+  },
+  {
+    "id": 16,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1"
+      }
+    },
+    "condition": {
+      "regexFilter": "^https?:\\/\\/(?:[a-z0-9-]+\\.)*?site2\\.com.*?\\?.*=(.*)",
+      "resourceTypes": [
+        "main_frame"
+      ]
+    }
+  },
+  {
+    "id": 17,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1"
+      }
+    },
+    "condition": {
+      "regexFilter": "^https?:\\/\\/(?:[a-z0-9-]+\\.)*?site\\.com.*?\\?to=([^&]*)",
+      "resourceTypes": [
+        "main_frame"
+      ]
+    }
+  },
+  {
+    "id": 18,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1"
+      }
+    },
+    "condition": {
+      "regexFilter": "^https?:\\/\\/(?:[a-z0-9-]+\\.)*?site3\\.com.*?\\?r=([^&]*)",
+      "resourceTypes": [
+        "main_frame"
+      ]
+    }
+  },
+  {
+    "id": 19,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1"
+      }
+    },
+    "condition": {
+      "regexFilter": "^https?:\\/\\/(?:[a-z0-9-]+\\.)*?linksynergy\\.com\\/.*?murl=([^&]*)",
+      "resourceTypes": [
+        "main_frame"
+      ]
+    }
+  },
+  {
+    "id": 20,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1"
+      }
+    },
+    "condition": {
+      "regexFilter": "^https?:\\/\\/(?:[a-z0-9-]+\\.)*?gate\\.sc\\/.*?url=([^&]*)",
+      "resourceTypes": [
+        "main_frame"
+      ]
+    }
+  },
+  {
+    "id": 21,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1"
+      }
+    },
+    "condition": {
+      "regexFilter": "^https?:\\/\\/vk\\.com\\/away\\.php\\?to=([^&]*)",
+      "resourceTypes": [
+        "main_frame"
+      ]
+    }
+  },
+  {
+    "id": 22,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1"
+      }
+    },
+    "condition": {
+      "regexFilter": "^https?:\\/\\/(?:[a-z0-9-]+\\.)*?curseforge\\.com\\/linkout\\?remoteUrl=([^&]*)",
+      "resourceTypes": [
+        "main_frame"
+      ]
+    }
+  },
+  {
+    "id": 23,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1"
+      }
+    },
+    "condition": {
+      "regexFilter": "^https?:\\/\\/l\\.messenger\\.com\\/l\\.php\\?u=([^&]*)",
+      "resourceTypes": [
+        "main_frame"
+      ]
+    }
+  },
+  {
+    "id": 24,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1"
+      }
+    },
+    "condition": {
+      "regexFilter": "^https?:\\/\\/(?:[a-z0-9-]+\\.)*?smartredirect\\.de.*?url=([^&]*)",
+      "resourceTypes": [
+        "main_frame"
+      ]
+    }
+  },
+  {
+    "id": 25,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1"
+      }
+    },
+    "condition": {
+      "regexFilter": ".*url=([^&]*)",
+      "resourceTypes": [
+        "main_frame"
+      ]
+    }
+  },
+  {
+    "id": 26,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1"
+      }
+    },
+    "condition": {
+      "regexFilter": ".*u=([^&]*)",
+      "resourceTypes": [
+        "main_frame"
+      ]
+    }
+  },
+  {
+    "id": 27,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1"
+      }
+    },
+    "condition": {
+      "regexFilter": "^https?:\\/\\/(?:[a-z0-9-]+\\.)*?dlp\\.imgsrc\\.ru\\/go\\/\\d+\\/\\d+\\/\\d+\\/([^&]*)",
+      "resourceTypes": [
+        "main_frame"
+      ]
+    }
+  },
+  {
+    "id": 28,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1"
+      }
+    },
+    "condition": {
+      "regexFilter": "^https?:\\/\\/(?:[a-z0-9-]+\\.)*?awstrack\\.me\\/.*\\/(https?.*?)\\/",
+      "resourceTypes": [
+        "main_frame"
+      ]
+    }
+  },
+  {
+    "id": 29,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1"
+      }
+    },
+    "condition": {
+      "regexFilter": "^https?:\\/\\/(?:[a-z0-9-]+\\.)*?exactag\\.com.*url=([^&]*)",
+      "resourceTypes": [
+        "main_frame"
+      ]
+    }
+  },
+  {
+    "id": 30,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1"
+      }
+    },
+    "condition": {
+      "regexFilter": "^https?:\\/\\/(?:[a-z0-9-]+\\.)*?disq\\.us\\/.*?url=([^&]*)%3A",
+      "resourceTypes": [
+        "main_frame"
+      ]
+    }
+  },
+  {
+    "id": 31,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1"
+      }
+    },
+    "condition": {
+      "regexFilter": "^https?:\\/\\/(?:[a-z0-9-]+\\.)*?anonym\\.to.*\\?([^&]*)",
+      "resourceTypes": [
+        "main_frame"
+      ]
+    }
+  },
+  {
+    "id": 32,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1"
+      }
+    },
+    "condition": {
+      "regexFilter": "^https?:\\/\\/kevinroebert\\.gitlab\\.io\\/ClearUrls\\/void\\/index\\.html\\?url=([^&]*)",
+      "resourceTypes": [
+        "main_frame"
+      ]
+    }
+  },
+  {
+    "id": 33,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1"
+      }
+    },
+    "condition": {
+      "regexFilter": "^https?:\\/\\/test\\.clearurls\\.xyz\\/void\\/index\\.html\\?url=([^&]*)",
+      "resourceTypes": [
+        "main_frame"
+      ]
+    }
+  },
+  {
+    "id": 34,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1"
+      }
+    },
+    "condition": {
+      "regexFilter": "^https?:\\/\\/(?:[a-z0-9-]+\\.)*?alabout\\.com.*url=([^&]*)",
+      "resourceTypes": [
+        "main_frame"
+      ]
+    }
+  },
+  {
+    "id": 35,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1"
+      }
+    },
+    "condition": {
+      "regexFilter": "^https?:\\/\\/(?:[a-z0-9-]+\\.)*?tradedoubler\\.com.*(?:url|_td_deeplink)=([^&]*)",
+      "resourceTypes": [
+        "main_frame"
+      ]
+    }
+  },
+  {
+    "id": 36,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1"
+      }
+    },
+    "condition": {
+      "regexFilter": "^https?:\\/\\/(?:[a-z0-9-]+\\.)*?srvtrck\\.com.*url=([^&]*)",
+      "resourceTypes": [
+        "main_frame"
+      ]
+    }
+  },
+  {
+    "id": 37,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1"
+      }
+    },
+    "condition": {
+      "regexFilter": "^https?:\\/\\/mysku\\.ru.*r=([^&]*)",
+      "resourceTypes": [
+        "main_frame"
+      ]
+    }
+  },
+  {
+    "id": 38,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1"
+      }
+    },
+    "condition": {
+      "regexFilter": "^https?:\\/\\/(?:[a-z0-9-]+\\.)*?admitad\\.com.*ulp=([^&]*)",
+      "resourceTypes": [
+        "main_frame"
+      ]
+    }
+  },
+  {
+    "id": 39,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1"
+      }
+    },
+    "condition": {
+      "regexFilter": "^https?:\\/\\/(?:[a-z0-9-]+\\.)*?digidip\\.net.*url=([^&]*)",
+      "resourceTypes": [
+        "main_frame"
+      ]
+    }
+  },
+  {
+    "id": 40,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1"
+      }
+    },
+    "condition": {
+      "regexFilter": "^https?:\\/\\/(?:[a-z0-9-]+\\.)*?dpbolvw\\.net.*url=([^&]*)",
+      "resourceTypes": [
+        "main_frame"
+      ]
+    }
+  },
+  {
+    "id": 41,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1"
+      }
+    },
+    "condition": {
+      "regexFilter": "^https?:\\/\\/(?:[a-z0-9-]+\\.)*?mailpanion\\.com.*destination=([^&]*)",
+      "resourceTypes": [
+        "main_frame"
+      ]
+    }
+  },
+  {
+    "id": 42,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1"
+      }
+    },
+    "condition": {
+      "regexFilter": "^https?:\\/\\/(?:[a-z0-9-]+\\.)*?signtr\\.website.*redirect=([^&]*)",
+      "resourceTypes": [
+        "main_frame"
+      ]
+    }
+  },
+  {
+    "id": 43,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1"
+      }
+    },
+    "condition": {
+      "regexFilter": "^https?:\\/\\/(?:[a-z0-9-]+\\.)*?mailtrack\\.io.*url=([^&]*)",
+      "resourceTypes": [
+        "main_frame"
+      ]
+    }
+  },
+  {
+    "id": 44,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1"
+      }
+    },
+    "condition": {
+      "regexFilter": "^https?:\\/\\/(?:[a-z0-9-]+\\.)*?effiliation\\.com.*url=([^&]*)",
+      "resourceTypes": [
+        "main_frame"
+      ]
+    }
+  },
+  {
+    "id": 45,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1"
+      }
+    },
+    "condition": {
+      "regexFilter": "^https?:\\/\\/(?:[a-z0-9-]+\\.)*?hlserve\\.com.*dest=([^&]*)",
+      "resourceTypes": [
+        "main_frame"
+      ]
+    }
+  },
+  {
+    "id": 46,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1"
+      }
+    },
+    "condition": {
+      "regexFilter": "^https?:\\/\\/(?:[a-z0-9-]+\\.)*?flexlinkspro\\.com.*url=([^&]*)",
+      "resourceTypes": [
+        "main_frame"
+      ]
+    }
+  },
+  {
+    "id": 47,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1"
+      }
+    },
+    "condition": {
+      "regexFilter": "^https?:\\/\\/refer\\.ccbill\\.com.*HTML=([^&]*)",
+      "resourceTypes": [
+        "main_frame"
+      ]
+    }
+  },
+  {
+    "id": 48,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1"
+      }
+    },
+    "condition": {
+      "regexFilter": "^https?:\\/\\/(?:[a-z0-9-]+\\.)*?idealo-partner\\.com.*trg=([^&]*)",
+      "resourceTypes": [
+        "main_frame"
+      ]
+    }
+  },
+  {
+    "id": 49,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1"
+      }
+    },
+    "condition": {
+      "regexFilter": "^https?:\\/\\/(?:[a-z0-9-]+\\.)*?webgains\\.com.*wgtarget=([^&]*)",
+      "resourceTypes": [
+        "main_frame"
+      ]
+    }
+  },
+  {
+    "id": 50,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1"
+      }
+    },
+    "condition": {
+      "regexFilter": "^https?:\\/\\/(?:[a-z0-9-]+\\.)*?getpocket\\.com.*url=([^&]*)",
+      "resourceTypes": [
+        "main_frame"
+      ]
+    }
+  },
+  {
+    "id": 51,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1"
+      }
+    },
+    "condition": {
+      "regexFilter": "^https?:\\/\\/(?:[a-z0-9-]+\\.)*?tokopedia\\.com\\/promo.*r=([^&]*)",
+      "resourceTypes": [
+        "main_frame"
+      ]
+    }
+  },
+  {
+    "id": 52,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1"
+      }
+    },
+    "condition": {
+      "regexFilter": "^https?:\\/\\/app\\.adjust\\.com.*redirect=([^&]*)",
+      "resourceTypes": [
+        "main_frame"
+      ]
+    }
+  },
+  {
+    "id": 53,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1"
+      }
+    },
+    "condition": {
+      "regexFilter": "^https?:\\/\\/duckduckgo\\.com\\/l\\/.*?uddg=([^&]+)",
+      "resourceTypes": [
+        "main_frame"
+      ]
+    }
+  },
+  {
+    "id": 54,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1"
+      }
+    },
+    "condition": {
+      "regexFilter": "^https?:\\/\\/.*?partner-ads\\.com\\/.*?htmlurl=([^&]+)",
+      "resourceTypes": [
+        "main_frame"
+      ]
+    }
+  },
+  {
+    "id": 55,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1"
+      }
+    },
+    "condition": {
+      "regexFilter": "^https?:\\/\\/href\\.li\\/\\?(http.+)",
+      "resourceTypes": [
+        "main_frame"
+      ]
+    }
+  },
+  {
+    "id": 56,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1"
+      }
+    },
+    "condition": {
+      "regexFilter": "^https?:\\/\\/track\\.adform\\.net\\/C\\/.*?ckurl=([^&]+)",
+      "resourceTypes": [
+        "main_frame"
+      ]
+    }
+  },
+  {
+    "id": 57,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1"
+      }
+    },
+    "condition": {
+      "regexFilter": "^https?:\\/\\/.*?artefact\\.com\\/trck\\/.*?deeplinkurl=([^&]+)",
+      "resourceTypes": [
+        "main_frame"
+      ]
+    }
+  },
+  {
+    "id": 58,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1"
+      }
+    },
+    "condition": {
+      "regexFilter": "^https?:\\/\\/.*?awin1\\.com\\/.*?ued=([^&]+)",
+      "resourceTypes": [
+        "main_frame"
+      ]
+    }
+  },
+  {
+    "id": 59,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1"
+      }
+    },
+    "condition": {
+      "regexFilter": "^https?:\\/\\/aaa\\.telekom\\.de\\/trck\\/.*?deeplinkurl=([^&]+)",
+      "resourceTypes": [
+        "main_frame"
+      ]
+    }
+  },
+  {
+    "id": 60,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1"
+      }
+    },
+    "condition": {
+      "regexFilter": "^https?:\\/\\/cc\\.loginfra\\.com\\/.*?u=([^&]+)",
+      "resourceTypes": [
+        "main_frame"
+      ]
+    }
+  },
+  {
+    "id": 61,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1"
+      }
+    },
+    "condition": {
+      "regexFilter": "^https?:\\/\\/t\\.umblr\\.com\\/redirect\\?z=([^&]+)",
+      "resourceTypes": [
+        "main_frame"
+      ]
+    }
+  },
+  {
+    "id": 62,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1"
+      }
+    },
+    "condition": {
+      "regexFilter": "^https?:\\/\\/go\\.skimresources\\.com\\/.*?url=([^&]+)",
+      "resourceTypes": [
+        "main_frame"
+      ]
+    }
+  },
+  {
+    "id": 63,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1"
+      }
+    },
+    "condition": {
+      "regexFilter": "^https?:\\/\\/prod\\.outgoing\\.prod\\.webservices\\.mozgcp\\.net\\/v1\\/.+?\\/([^&]+)",
+      "resourceTypes": [
+        "main_frame"
+      ]
+    }
+  },
+  {
+    "id": 64,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1"
+      }
+    },
+    "condition": {
+      "regexFilter": "^https?:\\/\\/redirect\\.viglink\\.com\\/.*?u=([^&]+)",
+      "resourceTypes": [
+        "main_frame"
+      ]
+    }
+  },
+  {
+    "id": 65,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1"
+      }
+    },
+    "condition": {
+      "regexFilter": "^https?:\\/\\/(?:[a-z0-9-]+\\.)*?amazon(?:\\.[a-z]{2,})\\/gp\\/[a-z]\\.html?.*U=([^&]*)",
+      "resourceTypes": [
+        "main_frame"
+      ]
+    }
+  },
+  {
+    "id": 66,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1"
+      }
+    },
+    "condition": {
+      "regexFilter": "^https?:\\/\\/(?:[a-z0-9-]+\\.)*?amazon(?:\\.[a-z]{2,})\\/gp\\/redirect\\.html?.*location=([^&]*)",
+      "resourceTypes": [
+        "main_frame"
+      ]
+    }
+  },
+  {
+    "id": 67,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1"
+      }
+    },
+    "condition": {
+      "regexFilter": "^https?:\\/\\/(?:[a-z0-9-]+\\.)*?google(?:\\.[a-z]{2,}){1,}\\/amp\\/s\\/([^&]*)",
+      "resourceTypes": [
+        "main_frame"
+      ]
+    }
+  },
+  {
+    "id": 68,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1"
+      }
+    },
+    "condition": {
+      "regexFilter": "^https?:\\/\\/(?:[a-z0-9-]+\\.)*?google(?:\\.[a-z]{2,}){1,}\\/img.+(?:\\?|&)imgurl=([^&]*)",
+      "resourceTypes": [
+        "main_frame"
+      ]
+    }
+  },
+  {
+    "id": 69,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1"
+      }
+    },
+    "condition": {
+      "regexFilter": "^https?:\\/\\/(?:[a-z0-9-]+\\.)*?google(?:\\.[a-z]{2,}){1,}\\/aclk.+(?:\\?|&)adurl=([^&]*)",
+      "resourceTypes": [
+        "main_frame"
+      ]
+    }
+  },
+  {
+    "id": 70,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1"
+      }
+    },
+    "condition": {
+      "regexFilter": "^https?:\\/\\/(?:[a-z0-9-]+\\.)*?duckduckgo.com\\/l\\/\\?.*uddg=([^&]*)",
+      "resourceTypes": [
+        "main_frame"
+      ]
+    }
+  },
+  {
+    "id": 71,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1"
+      }
+    },
+    "condition": {
+      "regexFilter": "^https?:\\/\\/(?:[a-z0-9-]+\\.)*?duckduckgo\\.com\\/y\\.js\\?.*u3=([^&]*)",
+      "resourceTypes": [
+        "main_frame"
+      ]
+    }
+  },
+  {
+    "id": 72,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1"
+      }
+    },
+    "condition": {
+      "regexFilter": "^https?:\\/\\/clickserve\\.dartsearch\\.net\\/link\\/click\\?.*ds_dest_url=([^&]*)",
+      "resourceTypes": [
+        "main_frame"
+      ]
+    }
+  },
+  {
+    "id": 73,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1"
+      }
+    },
+    "condition": {
+      "regexFilter": "^https?:\\/\\/(?:[a-z0-9-]+\\.)*?awin1\\.com\\/cread\\.php?.*ued=([^&]*)",
+      "resourceTypes": [
+        "main_frame"
+      ]
+    }
+  },
+  {
+    "id": 74,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1"
+      }
+    },
+    "condition": {
+      "regexFilter": "^https?:\\/\\/(?:[a-z0-9-]+\\.)*?cooldeal\\.by\\/redirect\\/.*to=([^&]*)",
+      "resourceTypes": [
+        "main_frame"
+      ]
+    }
+  },
+  {
+    "id": 75,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1"
+      }
+    },
+    "condition": {
+      "regexFilter": "^https?:\\/\\/(?:[a-z0-9-]+\\.)*?vk\\.com\\/away\\.php?.*to=([^&]*)",
+      "resourceTypes": [
+        "main_frame"
+      ]
+    }
+  },
+  {
+    "id": 76,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1"
+      }
+    },
+    "condition": {
+      "regexFilter": "^https?:\\/\\/(?:[a-z0-9-]+\\.)*?play\\.app\\.goo\\.gl\\/?.*link=([^&]*)",
+      "resourceTypes": [
+        "main_frame"
+      ]
+    }
+  },
+  {
+    "id": 77,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1"
+      }
+    },
+    "condition": {
+      "regexFilter": "^https?:\\/\\/(?:[a-z0-9-]+\\.)*?hurb\\.com\\/aud\\/([^&]*)",
+      "resourceTypes": [
+        "main_frame"
+      ]
+    }
+  },
+  {
+    "id": 78,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1"
+      }
+    },
+    "condition": {
+      "regexFilter": "^https?:\\/\\/(?:[a-z0-9-]+\\.)*?allshops\\.me\\/redirect\\/.+to=([^&]*)",
+      "resourceTypes": [
+        "main_frame"
+      ]
+    }
+  },
+  {
+    "id": 79,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1"
+      }
+    },
+    "condition": {
+      "regexFilter": "^https?:\\/\\/(?:[a-z0-9-]+\\.)*?shareasale\\.com\\/r\\.cfm.+urllink=([^&]*)",
+      "resourceTypes": [
+        "main_frame"
+      ]
+    }
+  },
+  {
+    "id": 80,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1"
+      }
+    },
+    "condition": {
+      "regexFilter": "^https?:\\/\\/(?:[a-z0-9-]+\\.)*?slack-redir\\.net\\/link\\?.*url=([^&]*)",
+      "resourceTypes": [
+        "main_frame"
+      ]
+    }
+  },
+  {
+    "id": 81,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1"
+      }
+    },
+    "condition": {
+      "regexFilter": "^https?:\\/\\/(?:[a-z0-9-]+\\.)*?redirectingat\\.com\\/\\?.*url=([^&]*)",
+      "resourceTypes": [
+        "main_frame"
+      ]
+    }
+  },
+  {
+    "id": 82,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1"
+      }
+    },
+    "condition": {
+      "regexFilter": "^https?:\\/\\/(?:[a-z0-9-]+\\.)*?(?:tkqlhce|anrdoezrs|dpbolvw)\\.(?:com|net)\\/.*?url=([^&]*)",
+      "resourceTypes": [
+        "main_frame"
+      ]
+    }
+  },
+  {
+    "id": 83,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1"
+      }
+    },
+    "condition": {
+      "regexFilter": "^https?:\\/\\/(?:[a-z0-9-]+\\.)*?ojrq\\.net\\/p\\/\\?.*return=([^&]*)",
+      "resourceTypes": [
+        "main_frame"
+      ]
+    }
+  },
+  {
+    "id": 84,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1"
+      }
+    },
+    "condition": {
+      "regexFilter": "^https?:\\/\\/rd\\.connexity\\.net\\/rd\\?.*t=([^&]*)",
+      "resourceTypes": [
+        "main_frame"
+      ]
+    }
+  },
+  {
+    "id": 85,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1"
+      }
+    },
+    "condition": {
+      "regexFilter": "^https?:\\/\\/t\\.cfjump\\.com\\/.*?Url=([^&]*)",
+      "resourceTypes": [
+        "main_frame"
+      ]
+    }
+  }
+]

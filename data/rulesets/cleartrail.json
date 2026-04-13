@@ -1,0 +1,45 @@
+{
+  "providers": {
+    "cleartrail_global": {
+      "urlPattern": ".*",
+      "completeProvider": false,
+      "rules": [
+        "srsltid",
+        "gad_source",
+        "gad_campaignid",
+        "gbraid",
+        "wbraid",
+        "ttclid",
+        "twclid",
+        "li_fat_id",
+        "_hsenc",
+        "_hsmi",
+        "mc_cid",
+        "mc_eid",
+        "_ke",
+        "_kx",
+        "epik",
+        "msclkid",
+        "ScCid",
+        "rdt_cid",
+        "_branch_match_id",
+        "_branch_referrer",
+        "mkt_tok"
+      ],
+      "rawRules": [],
+      "referralMarketing": [],
+      "exceptions": [],
+      "redirections": []
+    },
+    "cleartrail_youtube": {
+      "urlPattern": "^https?:\\/\\/(?:[a-z0-9-]+\\.)*?(?:youtube\\.com|youtu\\.be)",
+      "completeProvider": false,
+      "rules": [],
+      "rawRules": [],
+      "referralMarketing": [],
+      "exceptions": [],
+      "redirections": [],
+      "allowParams": ["v", "t", "list", "index", "feature", "start", "ab_channel"]
+    }
+  }
+}

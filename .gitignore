@@ -1,0 +1,8 @@
+node_modules/
+dist/
+*.js.map
+.DS_Store
+*.tsbuildinfo
+_metadata/
+playwright-report/
+test-results/

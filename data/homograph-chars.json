@@ -1,0 +1,33 @@
+{
+  "cyrillic": {
+    "\u0430": "a",
+    "\u0435": "e",
+    "\u043e": "o",
+    "\u0440": "p",
+    "\u0441": "c",
+    "\u0443": "y",
+    "\u0445": "x",
+    "\u0456": "i",
+    "\u0458": "j",
+    "\u0455": "s",
+    "\u0437": "z",
+    "\u043a": "k",
+    "\u043c": "m",
+    "\u043d": "n"
+  },
+  "greek": {
+    "\u03bf": "o",
+    "\u03b1": "a",
+    "\u03c1": "p",
+    "\u03bd": "v",
+    "\u03c9": "w"
+  },
+  "protectedDomains": [
+    "google", "facebook", "amazon", "apple", "microsoft", "paypal",
+    "netflix", "instagram", "twitter", "linkedin", "github", "dropbox",
+    "aliexpress", "alibaba", "ebay", "walmart", "target", "bestbuy",
+    "whatsapp", "telegram", "discord", "spotify", "youtube", "tiktok",
+    "bank", "chase", "wellsfargo", "bankofamerica", "santander", "bbva",
+    "reddit", "wikipedia", "stackoverflow"
+  ]
+}

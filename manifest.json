@@ -1,0 +1,40 @@
+{
+  "manifest_version": 3,
+  "name": "Clear Trail",
+  "short_name": "Clear Trail",
+  "version": "1.0.0",
+  "description": "Automatically removes tracking parameters from URLs as you browse.",
+  "permissions": [
+    "declarativeNetRequest",
+    "declarativeNetRequestFeedback",
+    "webNavigation",
+    "storage",
+    "alarms"
+  ],
+  "host_permissions": ["<all_urls>"],
+  "background": {
+    "service_worker": "dist/service-worker.js",
+    "type": "module"
+  },
+  "declarative_net_request": {
+    "rule_resources": [
+      {
+        "id": "static_rules",
+        "enabled": true,
+        "path": "rules/static_dnr_rules.json"
+      }
+    ]
+  },
+  "options_ui": {
+    "page": "dist/options/options.html",
+    "open_in_tab": false
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'self'"
+  }
+}

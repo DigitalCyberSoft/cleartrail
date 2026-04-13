@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Clear Trail - Settings</title>
+  <link rel="stylesheet" href="options.css">
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>Clear Trail</h1>
+      <span class="badge">Settings</span>
+    </div>
+
+    <div class="section">
+      <h2>Domain Whitelist</h2>
+      <p class="desc">URLs on these domains will never be cleaned. One domain per line.</p>
+      <textarea id="whitelist" rows="5" placeholder="example.com&#10;mybank.com"></textarea>
+    </div>
+
+    <div class="section">
+      <h2>Shortener Expansion</h2>
+      <div class="option-item">
+        <label class="switch">
+          <input type="checkbox" id="shortener-toggle">
+          <span class="slider"></span>
+        </label>
+        <div class="option-text">
+          <span class="label-text">Expand shortened URLs</span>
+          <span class="desc">Resolves bit.ly, t.co, etc. to their real destinations. Sends a request to the shortener service.</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>Rule Status</h2>
+      <div class="stats-grid">
+        <div class="stat-box">
+          <span class="stat-value" id="stat-providers">-</span>
+          <span class="stat-label">Providers</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-value" id="stat-dnr-params">-</span>
+          <span class="stat-label">DNR Params</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-value" id="stat-last-update">-</span>
+          <span class="stat-label">Last Update</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>Cache</h2>
+      <div class="stats-grid">
+        <div class="stat-box">
+          <span class="stat-value" id="stat-cache-unshortener">-</span>
+          <span class="stat-label">Unshortener</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-value" id="stat-cache-cleaning">-</span>
+          <span class="stat-label">Cleaning</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-value" id="stat-urls-cleaned">-</span>
+          <span class="stat-label">URLs Cleaned</span>
+        </div>
+      </div>
+      <div class="button-row">
+        <button id="btn-clear-caches" class="secondary-btn">Clear Caches</button>
+        <button id="btn-update-rules" class="secondary-btn">Update Rules Now</button>
+      </div>
+    </div>
+
+    <div class="footer-actions">
+      <div id="status" class="status-msg"></div>
+      <button id="btn-save" class="primary-btn">Save</button>
+    </div>
+  </div>
+  <script type="module" src="options.js"></script>
+</body>
+</html>

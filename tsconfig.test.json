@@ -1,0 +1,7 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "types": ["jest", "chrome"]
+  },
+  "include": ["src/**/*.ts", "tests/**/*.ts"]
+}
